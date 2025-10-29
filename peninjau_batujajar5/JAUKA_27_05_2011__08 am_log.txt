@@ -1,0 +1,15 @@
+[08:07:08 AM] IN dari Pibak :   Ganti Tunggu
+[08:08:34 AM] OUT ke Pibak :  mmm
+[08:08:41 AM] OUT ke Pibak :  mmm
+[08:08:52 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423 mmm
+[08:07:43 AM] IN dari Pibak :   Silahkan Tunggu
+[08:07:45 AM] IN dari Pibak :   Silahkan Tunggu
+[08:07:48 AM] IN dari Pibak :   Silahkan Tunggu
+[08:07:51 AM] IN dari Pibak :   Silahkan Tunggu
+[08:09:12 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423 mmm
+[08:09:15 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423 mmm
+[08:09:19 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423 mmm
+[08:08:12 AM] IN dari Pibak :   Tunggu
+[08:09:34 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423  Tunggu Silakan
+[08:09:40 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423  Silakan
+[08:09:44 AM] OUT ke Pibak : Ko 3423-23423 Ti32423 SP423  Ganti

@@ -1,0 +1,74 @@
+[02:15:52 PM] OUT ke Pibak : Dari34243 SP34234 Ki:34234 Tu:42342 Mu:3423 tst
+[02:15:56 PM] OUT ke Pibak : Dari34243 SP34234 Ki:34234 Tu:42342 Mu:3423 tst
+[02:16:02 PM] OUT ke Pibak : Dari34243 SP34234 Ki:34234 Tu:42342 Mu:3423 tst
+[02:16:08 PM] OUT ke Pibak : Dari34243 SP34234 Ki:34234 Tu:42342 Mu:3423 tst
+[02:19:34 PM] IN dari Pibak :   Ganti Tunggu Silahkan
+[02:21:58 PM] IN dari Pibak :   Ganti Tunggu Silahkan
+[02:22:34 PM] IN dari Pibak :   Ganti Tunggu Silahkan
+[02:23:33 PM] IN dari Pibak :   Ganti Tunggu Silahkan
+[02:25:36 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:41:32 PM] IN dari Pibak :   Ganti
+[02:42:54 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:42:56 PM] IN dari Pibak :   Ganti Tunggu
+[02:44:19 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:22 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:27 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:32 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:36 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:39 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:41 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:41 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:44:43 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:08 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:24 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:36 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:39 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:58 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:05 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:14 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:21 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:35 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:40 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:46:47 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb
+[02:45:51 PM] IN dari Pibak :   Ganti Tunggu
+[02:45:54 PM] IN dari Pibak :   Ganti Tunggu
+[02:45:56 PM] IN dari Pibak :   Ganti Tunggu
+[02:45:59 PM] IN dari Pibak :   Ganti Tunggu
+[02:47:18 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb Silakan Ganti
+[02:47:25 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb Silakan Ganti
+[02:47:31 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb Silakan Ganti Silakan
+[02:47:15 PM] IN dari Pibak :   Silahkan Tunggu Ganti
+[02:48:55 PM] OUT ke Pibak : Ko 34234-32423 Ti32423 SP23423 bbb Silakan Ganti Silakan
+[02:49:08 PM] OUT ke Pibak :   Tunggu Ganti
+[02:52:37 PM] OUT ke Pibak :   Tunggu Tunggu Ganti
+[02:52:46 PM] OUT ke Pibak :   Silakan Silakan
+[02:53:14 PM] IN dari Pibak :   Tunggu Tunggu
+[02:54:30 PM] OUT ke Pibak :   Silakan Silakan Ganti Tunggu
+[02:54:36 PM] OUT ke Pibak :   Ganti Silakan
+[02:54:52 PM] OUT ke Pibak :   Ganti Silakan
+[02:55:18 PM] OUT ke Pibak :   Ganti Silakan
+[02:55:18 PM] OUT ke Pibak :   Ganti Silakan
+[02:55:38 PM] OUT ke Pibak :   Tunggu Tunggu Tunggu Tunggu
+[02:55:44 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:55:46 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:55:47 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:55:51 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:55:53 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:55:55 PM] OUT ke Pibak :   Silakan Silakan Silakan
+[02:57:30 PM] OUT ke Pibak : Ko - Ti SP  Silakan
+[02:57:43 PM] OUT ke Pibak : Ko - Ti SP  Ganti Ganti
+[02:57:55 PM] OUT ke Pibak : Ko - Ti SP  Tunggu Tunggu Tunggu
+[02:58:02 PM] OUT ke Pibak : Ko - Ti SP  Silakan Silakan Silakan
+[02:58:15 PM] OUT ke Pibak : Ko - Ti SP  Silakan Tunggu
+[02:58:19 PM] OUT ke Pibak : Ko - Ti SP  Silakan Tunggu Ganti Silakan
+[02:58:24 PM] OUT ke Pibak : Ko - Ti SP  Silakan Ganti Tunggu
+[02:58:36 PM] OUT ke Pibak : Ko - Ti SP  Silakan Ganti Tunggu Silakan
+[02:58:42 PM] OUT ke Pibak : Ko - Ti SP  Silakan
+[02:58:46 PM] OUT ke Pibak : Ko - Ti SP  Silakan
+[02:58:53 PM] OUT ke Pibak : Ko - Ti SP  Ganti
+[02:58:57 PM] OUT ke Pibak : Ko - Ti SP  Tunggu

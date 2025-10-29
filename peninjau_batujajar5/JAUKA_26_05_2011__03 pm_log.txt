@@ -1,0 +1,38 @@
+[03:00:25 PM] IN dari Pibak :  
+[03:01:40 PM] OUT ke Pibak :   Tunggu
+[03:01:45 PM] OUT ke Pibak :   Tunggu
+[03:01:51 PM] OUT ke Pibak :   Tunggu
+[03:02:00 PM] OUT ke Pibak :   Ganti
+[03:02:22 PM] OUT ke Pibak :   Ganti
+[03:02:27 PM] OUT ke Pibak :   Silakan
+[03:02:37 PM] OUT ke Pibak :   Tunggu
+[03:02:52 PM] IN dari Pibak :   Ganti
+[03:03:00 PM] IN dari Pibak :   Ganti Ganti
+[03:03:02 PM] IN dari Pibak :   Ganti Ganti Tunggu
+[03:03:04 PM] IN dari Pibak :  
+[03:05:09 PM] OUT ke Pibak :  k Silakan
+[03:04:11 PM] IN dari Pibak :   Silahkan Tunggu Ganti
+[03:04:22 PM] IN dari Pibak :   Silahkan Tunggu Ganti
+[03:04:25 PM] IN dari Pibak :   Silahkan Tunggu Ganti
+[03:29:13 PM] IN dari Pibak :   Ganti Tunggu
+[03:29:17 PM] IN dari Pibak :   Ganti Tunggu
+[03:30:46 PM] OUT ke Pibak :  kjhjk
+[03:30:51 PM] OUT ke Pibak :  kjhjk
+[03:30:54 PM] OUT ke Pibak :  kjhjk
+[03:30:56 PM] OUT ke Pibak :  kjhjk
+[03:29:42 PM] IN dari Pibak :   Ganti Tunggu
+[03:31:07 PM] OUT ke Pibak :  kjhjk
+[03:31:08 PM] OUT ke Pibak :  kjhjk
+[03:31:09 PM] OUT ke Pibak :  kjhjk
+[03:31:09 PM] OUT ke Pibak :  kjhjk
+[03:31:09 PM] OUT ke Pibak :  kjhjk
+[03:31:10 PM] OUT ke Pibak :  kjhjk
+[03:31:10 PM] OUT ke Pibak :  kjhjk
+[03:31:10 PM] OUT ke Pibak :  kjhjk
+[03:31:14 PM] OUT ke Pibak :  kjhjk
+[03:31:16 PM] OUT ke Pibak :  kjhjk
+[03:30:04 PM] IN dari Pibak :   Ganti Tunggu Tunggu
+[03:31:27 PM] OUT ke Pibak :  kjhjk
+[03:31:29 PM] OUT ke Pibak :  kjhjk
+[03:31:40 PM] OUT ke Pibak : SP34232 Jarak42332 Tu:2333 kjhjk
+[03:31:46 PM] OUT ke Pibak : SP34232 Jarak42332 Tu:2333 kjhjk

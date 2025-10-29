@@ -1,0 +1,26 @@
+[01:13:06 PM] OUT ke Pibak :  tst
+[01:12:05 PM] IN dari Pibak :  kljkl
+[01:12:28 PM] IN dari Pibak :  poiuy
+[01:13:55 PM] OUT ke Pibak :  tst
+[01:21:35 PM] OUT ke Pibak :  tst
+[01:21:35 PM] OUT ke Pibak :  tst
+[01:21:47 PM] OUT ke Pibak :  tst
+[01:20:59 PM] IN dari Pibak :  ggg
+[01:22:21 PM] OUT ke Pibak :  tst
+[01:22:47 PM] IN dari Pibak :  juyyhh
+[01:24:08 PM] OUT ke Pibak :  tst
+[01:23:26 PM] IN dari Pibak :  juyyhh
+[01:24:46 PM] IN dari Pibak :  yuyuy
+[01:24:49 PM] IN dari Pibak :  yuyuy
+[01:24:51 PM] IN dari Pibak :  yuyuy
+[01:25:00 PM] IN dari Pibak :  yuyuy Ganti Tunggu
+[01:26:22 PM] OUT ke Pibak :  tst
+[01:26:26 PM] OUT ke Pibak :  tst
+[01:26:30 PM] OUT ke Pibak :  tst
+[01:26:50 PM] OUT ke Pibak :  tst
+[01:26:57 PM] OUT ke Pibak :  tst
+[01:26:59 PM] OUT ke Pibak :  tst
+[01:27:03 PM] OUT ke Pibak :  tst
+[01:27:26 PM] OUT ke Pibak : Ko 32432-32423 Ti32423 SP23 tst
+[01:28:35 PM] OUT ke Pibak : SP34232 Jarak23423 Tu:23423 tst
+[01:29:22 PM] OUT ke Pibak : Dari34243 SP34234 Ki:34234 Tu:42342 Mu:3423 tst
